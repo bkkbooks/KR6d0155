@@ -1,0 +1,807 @@
+canonical_identifier: bkk:krp/KR6d0155/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6d0155_T_000-0664b, 'n': 0664b, ed: T, source_xml_id: T46.1925.0664b}
+  - {type: line-break, offset: 0, content: '', id: KR6d0155_T_000-0664b01, ed: T, 'n': 0664b01}
+  - {type: line-break, offset: 0, content: '', id: KR6d0155_T_000-0664b02, ed: T, 'n': 0664b02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6d0155_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6d0155_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6d0155_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6d0155_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '9', id: KR6d0155_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '2', id: KR6d0155_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '5', id: KR6d0155_T_000-bkkpn7}
+  - {type: line-break, offset: 0, content: '', id: KR6d0155_T_000-0664b03, ed: T, 'n': 0664b03}
+  - {type: line-break, offset: 8, content: '', id: KR6d0155_T_000-0664b04, ed: T, 'n': 0664b04}
+  - {type: line-break, offset: 8, content: '', id: KR6d0155_T_000-0664b05, ed: T, 'n': 0664b05}
+  - {type: xml-element, offset: 8, content: '', id: pT46p0664b0501, name: p, role: open, attrs: {'xml:id': pT46p0664b0501}}
+  - {type: punctuation, offset: 14, content: 。, id: KR6d0155_T_000-bkkpn8}
+  - {type: variant, offset: 18, length: 1, content: 歸, 甲: 歸依}
+  - {type: punctuation, offset: 19, content: 。, id: KR6d0155_T_000-bkkpn9}
+  - {type: variant, offset: 21, length: 1, content: 歸, 甲: 歸依}
+  - {type: variant, offset: 21, length: 3, content: 青瘀想, 甲: 壞想}
+  - {type: punctuation, offset: 24, content: 。, id: KR6d0155_T_000-bkkpn10}
+  - {type: variant, offset: 24, length: 1, content: 歸, 甲: 歸依}
+  - {type: line-break, offset: 25, content: '', id: KR6d0155_T_000-0664b06, ed: T, 'n': 0664b06}
+  - {type: variant, offset: 25, length: 2, content: 壞想, 甲: 血塗漫想}
+  - {type: variant, offset: 28, length: 4, content: 血塗漫想, 甲: 膿爛想}
+  - {type: variant, offset: 33, length: 3, content: 膿爛想, 甲: 青瘀想}
+  - {type: variant, offset: 33, length: 1, content: 辯, 甲: 辨}
+  - {type: punctuation, offset: 34, content: 。, id: KR6d0155_T_000-bkkpn11}
+  - {type: variant, offset: 35, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 37, length: 1, content: 興, 甲: 興出}
+  - {type: punctuation, offset: 38, content: 。, id: KR6d0155_T_000-bkkpn12}
+  - {type: punctuation, offset: 42, content: 。, id: KR6d0155_T_000-bkkpn13}
+  - {type: line-break, offset: 42, content: '', id: KR6d0155_T_000-0664b07, ed: T, 'n': 0664b07}
+  - {type: punctuation, offset: 46, content: 。, id: KR6d0155_T_000-bkkpn14}
+  - {type: variant, offset: 52, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 53, length: 1, content: 辯, 甲: 辨}
+  - {type: punctuation, offset: 56, content: 。, id: KR6d0155_T_000-bkkpn15}
+  - {type: line-break, offset: 59, content: '', id: KR6d0155_T_000-0664b08, ed: T, 'n': 0664b08}
+  - {type: punctuation, offset: 63, content: 。, id: KR6d0155_T_000-bkkpn16}
+  - {type: line-break, offset: 76, content: '', id: KR6d0155_T_000-0664b09, ed: T, 'n': 0664b09}
+  - {type: punctuation, offset: 78, content: 。, id: KR6d0155_T_000-bkkpn17}
+  - {type: punctuation, offset: 85, content: 。, id: KR6d0155_T_000-bkkpn18}
+  - {type: line-break, offset: 93, content: '', id: KR6d0155_T_000-0664b10, ed: T, 'n': 0664b10}
+  - {type: punctuation, offset: 94, content: 。, id: KR6d0155_T_000-bkkpn19}
+  - {type: variant, offset: 98, length: 4, content: 則有二十, 甲: 二十則有}
+  - {type: punctuation, offset: 101, content: 。, id: KR6d0155_T_000-bkkpn20}
+  - {type: variant, offset: 102, length: 2, content: 如是, 甲: ''}
+  - {type: punctuation, offset: 106, content: 。, id: KR6d0155_T_000-bkkpn21}
+  - {type: line-break, offset: 109, content: '', id: KR6d0155_T_000-0664b11, ed: T, 'n': 0664b11}
+  - {type: variant, offset: 109, length: 1, content: 法, 甲: 法本}
+  - {type: punctuation, offset: 110, content: 。, id: KR6d0155_T_000-bkkpn22}
+  - {type: punctuation, offset: 116, content: 。, id: KR6d0155_T_000-bkkpn23}
+  - {type: variant, offset: 117, length: 1, content: 辯, 甲: 辨}
+  - {type: punctuation, offset: 123, content: 。, id: KR6d0155_T_000-bkkpn24}
+  - {type: line-break, offset: 126, content: '', id: KR6d0155_T_000-0664b12, ed: T, 'n': 0664b12}
+  - {type: punctuation, offset: 133, content: 。, id: KR6d0155_T_000-bkkpn25}
+  - {type: variant, offset: 136, length: 1, content: 辯, 甲: 辨}
+  - {type: punctuation, offset: 139, content: 。, id: KR6d0155_T_000-bkkpn26}
+  - {type: punctuation, offset: 143, content: 。, id: KR6d0155_T_000-bkkpn27}
+  - {type: line-break, offset: 143, content: '', id: KR6d0155_T_000-0664b13, ed: T, 'n': 0664b13}
+  - {type: punctuation, offset: 149, content: 。, id: KR6d0155_T_000-bkkpn28}
+  - {type: punctuation, offset: 153, content: 。, id: KR6d0155_T_000-bkkpn29}
+  - {type: xml-element, offset: 153, content: '', id: pT46p0664b0501_end, name: p, role: close, attrs: {'xml:id': pT46p0664b0501}}
+  - {type: line-break, offset: 153, content: '', id: KR6d0155_T_000-0664b14, ed: T, 'n': 0664b14}
+  - {type: xml-element, offset: 153, content: '', id: pT46p0664b1401, name: p, role: open, attrs: {'xml:id': pT46p0664b1401}}
+  - {type: substitution, offset: 160, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
+  - {type: xml-element, offset: 161, content: '', id: pT46p0664b1401_end, name: p, role: close, attrs: {'xml:id': pT46p0664b1401}}
+  - {type: line-break, offset: 161, content: '', id: KR6d0155_T_000-0664b15, ed: T, 'n': 0664b15}
+  - {type: xml-element, offset: 161, content: '', id: pT46p0664b1501, name: p, role: open, attrs: {'xml:id': pT46p0664b1501}}
+  - {type: indent, offset: 161, content: 　, id: KR6d0155_T_000-bkkind1}
+  - {type: variant, offset: 161, length: 1, content: 德, 甲: ''}
+  - {type: xml-element, offset: 165, content: '', id: pT46p0664b1501_end, name: p, role: close, attrs: {'xml:id': pT46p0664b1501}}
+  - {type: line-break, offset: 165, content: '', id: KR6d0155_T_000-0664b16, ed: T, 'n': 0664b16}
+  - {type: xml-element, offset: 165, content: '', id: pT46p0664b1601, name: p, role: open, attrs: {'xml:id': pT46p0664b1601}}
+  - {type: indent, offset: 165, content: 　, id: KR6d0155_T_000-bkkind2}
+  - {type: indent, offset: 165, content: 　, id: KR6d0155_T_000-bkkind3}
+  - {type: xml-element, offset: 171, content: '', id: pT46p0664b1601_end, name: p, role: close, attrs: {'xml:id': pT46p0664b1601}}
+  - {type: line-break, offset: 171, content: '', id: KR6d0155_T_000-0664b17, ed: T, 'n': 0664b17}
+  - {type: xml-element, offset: 171, content: '', id: pT46p0664b1701, name: p, role: open, attrs: {'xml:id': pT46p0664b1701}}
+  - {type: indent, offset: 171, content: 　, id: KR6d0155_T_000-bkkind4}
+  - {type: indent, offset: 171, content: 　, id: KR6d0155_T_000-bkkind5}
+  - {type: variant, offset: 174, length: 1, content: 辯, 甲: 辨}
+  - {type: xml-element, offset: 177, content: '', id: pT46p0664b1701_end, name: p, role: close, attrs: {'xml:id': pT46p0664b1701}}
+  - {type: line-break, offset: 177, content: '', id: KR6d0155_T_000-0664b18, ed: T, 'n': 0664b18}
+  - {type: xml-element, offset: 177, content: '', id: pT46p0664b1801, name: p, role: open, attrs: {'xml:id': pT46p0664b1801}}
+  - {type: indent, offset: 177, content: 　, id: KR6d0155_T_000-bkkind6}
+  - {type: indent, offset: 177, content: 　, id: KR6d0155_T_000-bkkind7}
+  - {type: xml-element, offset: 184, content: '', id: pT46p0664b1801_end, name: p, role: close, attrs: {'xml:id': pT46p0664b1801}}
+  - {type: line-break, offset: 184, content: '', id: KR6d0155_T_000-0664b19, ed: T, 'n': 0664b19}
+  - {type: xml-element, offset: 184, content: '', id: pT46p0664b1901, name: p, role: open, attrs: {'xml:id': pT46p0664b1901}}
+  - {type: indent, offset: 184, content: 　, id: KR6d0155_T_000-bkkind8}
+  - {type: indent, offset: 184, content: 　, id: KR6d0155_T_000-bkkind9}
+  - {type: xml-element, offset: 191, content: '', id: pT46p0664b1901_end, name: p, role: close, attrs: {'xml:id': pT46p0664b1901}}
+  - {type: line-break, offset: 191, content: '', id: KR6d0155_T_000-0664b20, ed: T, 'n': 0664b20}
+  - {type: xml-element, offset: 191, content: '', id: pT46p0664b2001, name: p, role: open, attrs: {'xml:id': pT46p0664b2001}}
+  - {type: indent, offset: 191, content: 　, id: KR6d0155_T_000-bkkind10}
+  - {type: indent, offset: 191, content: 　, id: KR6d0155_T_000-bkkind11}
+  - {type: variant, offset: 194, length: 3, content: 青瘀想, 甲: 壞想}
+  - {type: xml-element, offset: 199, content: '', id: pT46p0664b2001_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2001}}
+  - {type: line-break, offset: 199, content: '', id: KR6d0155_T_000-0664b21, ed: T, 'n': 0664b21}
+  - {type: xml-element, offset: 199, content: '', id: pT46p0664b2101, name: p, role: open, attrs: {'xml:id': pT46p0664b2101}}
+  - {type: indent, offset: 199, content: 　, id: KR6d0155_T_000-bkkind12}
+  - {type: indent, offset: 199, content: 　, id: KR6d0155_T_000-bkkind13}
+  - {type: variant, offset: 201, length: 12, content: 皮肉黃赤瘀黑青黤。是為青瘀, 甲: 風吹日曝轉大裂壞在地是為壞}
+  - {type: variant, offset: 203, length: 1, content: 辯, 甲: 辨}
+  - {type: xml-element, offset: 208, content: '', id: pT46p0664b2101_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2101}}
+  - {type: line-break, offset: 208, content: '', id: KR6d0155_T_000-0664b22, ed: T, 'n': 0664b22}
+  - {type: xml-element, offset: 208, content: '', id: pT46p0664b2201, name: p, role: open, attrs: {'xml:id': pT46p0664b2201}}
+  - {type: indent, offset: 208, content: 　, id: KR6d0155_T_000-bkkind14}
+  - {type: indent, offset: 208, content: 　, id: KR6d0155_T_000-bkkind15}
+  - {type: variant, offset: 213, length: 1, content: 論, 甲: 論也}
+  - {type: xml-element, offset: 214, content: '', id: pT46p0664b2201_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2201}}
+  - {type: line-break, offset: 214, content: '', id: KR6d0155_T_000-0664b23, ed: T, 'n': 0664b23}
+  - {type: xml-element, offset: 214, content: '', id: pT46p0664b2301, name: p, role: open, attrs: {'xml:id': pT46p0664b2301}}
+  - {type: indent, offset: 214, content: 　, id: KR6d0155_T_000-bkkind16}
+  - {type: indent, offset: 214, content: 　, id: KR6d0155_T_000-bkkind17}
+  - {type: variant, offset: 215, length: 2, content: 壞想, 甲: 血塗漫想}
+  - {type: xml-element, offset: 220, content: '', id: pT46p0664b2301_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2301}}
+  - {type: line-break, offset: 220, content: '', id: KR6d0155_T_000-0664b24, ed: T, 'n': 0664b24}
+  - {type: xml-element, offset: 220, content: '', id: pT46p0664b2401, name: p, role: open, attrs: {'xml:id': pT46p0664b2401}}
+  - {type: indent, offset: 220, content: 　, id: KR6d0155_T_000-bkkind18}
+  - {type: indent, offset: 220, content: 　, id: KR6d0155_T_000-bkkind19}
+  - {type: variant, offset: 221, length: 13, content: 風吹日曝。轉大裂壞在地。是為壞, 甲: 處處膿血流溢污穢塗漫是為血塗漫}
+  - {type: xml-element, offset: 227, content: '', id: KR6d0155_T_000-bkkxmlele1, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 231, content: '', id: KR6d0155_T_000-bkkxmlele2, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 231, content: '', id: pT46p0664b2401_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2401}}
+  - {type: line-break, offset: 231, content: '', id: KR6d0155_T_000-0664b25, ed: T, 'n': 0664b25}
+  - {type: xml-element, offset: 231, content: '', id: pT46p0664b2501, name: p, role: open, attrs: {'xml:id': pT46p0664b2501}}
+  - {type: indent, offset: 231, content: 　, id: KR6d0155_T_000-bkkind20}
+  - {type: indent, offset: 231, content: 　, id: KR6d0155_T_000-bkkind21}
+  - {type: variant, offset: 236, length: 4, content: 血塗漫想, 甲: 膿爛想}
+  - {type: xml-element, offset: 239, content: '', id: pT46p0664b2501_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2501}}
+  - {type: line-break, offset: 239, content: '', id: KR6d0155_T_000-0664b26, ed: T, 'n': 0664b26}
+  - {type: xml-element, offset: 239, content: '', id: pT46p0664b2601, name: p, role: open, attrs: {'xml:id': pT46p0664b2601}}
+  - {type: indent, offset: 239, content: 　, id: KR6d0155_T_000-bkkind22}
+  - {type: indent, offset: 239, content: 　, id: KR6d0155_T_000-bkkind23}
+  - {type: variant, offset: 244, length: 15, content: 處處膿血流溢。污穢塗漫。是為血塗漫, 甲: 蟲膿流出皮肉壞爛滂沱在地是為膿爛}
+  - {type: xml-element, offset: 246, content: '', id: pT46p0664b2601_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2601}}
+  - {type: line-break, offset: 246, content: '', id: KR6d0155_T_000-0664b27, ed: T, 'n': 0664b27}
+  - {type: xml-element, offset: 246, content: '', id: pT46p0664b2701, name: p, role: open, attrs: {'xml:id': pT46p0664b2701}}
+  - {type: indent, offset: 246, content: 　, id: KR6d0155_T_000-bkkind24}
+  - {type: indent, offset: 246, content: 　, id: KR6d0155_T_000-bkkind25}
+  - {type: xml-element, offset: 253, content: '', id: pT46p0664b2701_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2701}}
+  - {type: line-break, offset: 253, content: '', id: KR6d0155_T_000-0664b28, ed: T, 'n': 0664b28}
+  - {type: xml-element, offset: 253, content: '', id: pT46p0664b2801, name: p, role: open, attrs: {'xml:id': pT46p0664b2801}}
+  - {type: indent, offset: 253, content: 　, id: KR6d0155_T_000-bkkind26}
+  - {type: xml-element, offset: 257, content: '', id: pT46p0664b2801_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2801}}
+  - {type: line-break, offset: 257, content: '', id: KR6d0155_T_000-0664b29, ed: T, 'n': 0664b29}
+  - {type: xml-element, offset: 257, content: '', id: pT46p0664b2901, name: p, role: open, attrs: {'xml:id': pT46p0664b2901}}
+  - {type: indent, offset: 257, content: 　, id: KR6d0155_T_000-bkkind27}
+  - {type: indent, offset: 257, content: 　, id: KR6d0155_T_000-bkkind28}
+  - {type: variant, offset: 261, length: 3, content: 膿爛想, 甲: 青瘀想}
+  - {type: xml-element, offset: 264, content: '', id: pT46p0664b2901_end, name: p, role: close, attrs: {'xml:id': pT46p0664b2901}}
+  - {type: page-break, offset: 264, content: '', id: KR6d0155_T_000-0664c, 'n': 0664c, ed: T, source_xml_id: T46.1925.0664c}
+  - {type: line-break, offset: 264, content: '', id: KR6d0155_T_000-0664c01, ed: T, 'n': 0664c01}
+  - {type: xml-element, offset: 264, content: '', id: pT46p0664c0101, name: p, role: open, attrs: {'xml:id': pT46p0664c0101}}
+  - {type: indent, offset: 264, content: 　, id: KR6d0155_T_000-bkkind29}
+  - {type: indent, offset: 264, content: 　, id: KR6d0155_T_000-bkkind30}
+  - {type: variant, offset: 268, length: 16, content: 蟲膿流出。皮肉壞爛。滂沱在地。是為膿爛, 甲: 皮肉黃赤瘀黑青黤是為青瘀}
+  - {type: xml-element, offset: 271, content: '', id: pT46p0664c0101_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0101}}
+  - {type: line-break, offset: 271, content: '', id: KR6d0155_T_000-0664c02, ed: T, 'n': 0664c02}
+  - {type: xml-element, offset: 271, content: '', id: pT46p0664c0201, name: p, role: open, attrs: {'xml:id': pT46p0664c0201}}
+  - {type: indent, offset: 271, content: 　, id: KR6d0155_T_000-bkkind31}
+  - {type: indent, offset: 271, content: 　, id: KR6d0155_T_000-bkkind32}
+  - {type: xml-element, offset: 278, content: '', id: pT46p0664c0201_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0201}}
+  - {type: line-break, offset: 278, content: '', id: KR6d0155_T_000-0664c03, ed: T, 'n': 0664c03}
+  - {type: xml-element, offset: 278, content: '', id: pT46p0664c0301, name: p, role: open, attrs: {'xml:id': pT46p0664c0301}}
+  - {type: indent, offset: 278, content: 　, id: KR6d0155_T_000-bkkind33}
+  - {type: indent, offset: 278, content: 　, id: KR6d0155_T_000-bkkind34}
+  - {type: variant, offset: 278, length: 1, content: 外, 甲: 外道}
+  - {type: xml-element, offset: 287, content: '', id: pT46p0664c0301_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0301}}
+  - {type: line-break, offset: 287, content: '', id: KR6d0155_T_000-0664c04, ed: T, 'n': 0664c04}
+  - {type: xml-element, offset: 287, content: '', id: pT46p0664c0401, name: p, role: open, attrs: {'xml:id': pT46p0664c0401}}
+  - {type: indent, offset: 287, content: 　, id: KR6d0155_T_000-bkkind35}
+  - {type: indent, offset: 287, content: 　, id: KR6d0155_T_000-bkkind36}
+  - {type: variant, offset: 287, length: 2, content: 能壞, 甲: 不降}
+  - {type: xml-element, offset: 296, content: '', id: KR6d0155_T_000-bkkxmlele3, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 301, content: '', id: KR6d0155_T_000-bkkxmlele4, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 301, content: '', id: pT46p0664c0401_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0401}}
+  - {type: line-break, offset: 301, content: '', id: KR6d0155_T_000-0664c05, ed: T, 'n': 0664c05}
+  - {type: xml-element, offset: 301, content: '', id: pT46p0664c0501, name: p, role: open, attrs: {'xml:id': pT46p0664c0501}}
+  - {type: indent, offset: 301, content: 　, id: KR6d0155_T_000-bkkind37}
+  - {type: indent, offset: 301, content: 　, id: KR6d0155_T_000-bkkind38}
+  - {type: variant, offset: 306, length: 1, content: 爴T54n2128_p0359b10, 大: 𭺙}
+  - {type: xml-element, offset: 309, content: '', id: pT46p0664c0501_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0501}}
+  - {type: line-break, offset: 309, content: '', id: KR6d0155_T_000-0664c06, ed: T, 'n': 0664c06}
+  - {type: xml-element, offset: 309, content: '', id: pT46p0664c0601, name: p, role: open, attrs: {'xml:id': pT46p0664c0601}}
+  - {type: indent, offset: 309, content: 　, id: KR6d0155_T_000-bkkind39}
+  - {type: indent, offset: 309, content: 　, id: KR6d0155_T_000-bkkind40}
+  - {type: xml-element, offset: 318, content: '', id: pT46p0664c0601_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0601}}
+  - {type: line-break, offset: 318, content: '', id: KR6d0155_T_000-0664c07, ed: T, 'n': 0664c07}
+  - {type: xml-element, offset: 318, content: '', id: pT46p0664c0701, name: p, role: open, attrs: {'xml:id': pT46p0664c0701}}
+  - {type: indent, offset: 318, content: 　, id: KR6d0155_T_000-bkkind41}
+  - {type: indent, offset: 318, content: 　, id: KR6d0155_T_000-bkkind42}
+  - {type: xml-element, offset: 326, content: '', id: KR6d0155_T_000-bkkxmlele5, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 331, content: '', id: KR6d0155_T_000-bkkxmlele6, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 331, content: '', id: pT46p0664c0701_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0701}}
+  - {type: line-break, offset: 331, content: '', id: KR6d0155_T_000-0664c08, ed: T, 'n': 0664c08}
+  - {type: xml-element, offset: 331, content: '', id: pT46p0664c0801, name: p, role: open, attrs: {'xml:id': pT46p0664c0801}}
+  - {type: indent, offset: 331, content: 　, id: KR6d0155_T_000-bkkind43}
+  - {type: xml-element, offset: 335, content: '', id: pT46p0664c0801_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0801}}
+  - {type: line-break, offset: 335, content: '', id: KR6d0155_T_000-0664c09, ed: T, 'n': 0664c09}
+  - {type: xml-element, offset: 335, content: '', id: pT46p0664c0901, name: p, role: open, attrs: {'xml:id': pT46p0664c0901}}
+  - {type: indent, offset: 335, content: 　, id: KR6d0155_T_000-bkkind44}
+  - {type: indent, offset: 335, content: 　, id: KR6d0155_T_000-bkkind45}
+  - {type: xml-element, offset: 343, content: '', id: pT46p0664c0901_end, name: p, role: close, attrs: {'xml:id': pT46p0664c0901}}
+  - {type: line-break, offset: 343, content: '', id: KR6d0155_T_000-0664c10, ed: T, 'n': 0664c10}
+  - {type: xml-element, offset: 343, content: '', id: pT46p0664c1001, name: p, role: open, attrs: {'xml:id': pT46p0664c1001}}
+  - {type: indent, offset: 343, content: 　, id: KR6d0155_T_000-bkkind46}
+  - {type: indent, offset: 343, content: 　, id: KR6d0155_T_000-bkkind47}
+  - {type: variant, offset: 348, length: 1, content: 志, 甲: 悉}
+  - {type: xml-element, offset: 351, content: '', id: pT46p0664c1001_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1001}}
+  - {type: line-break, offset: 351, content: '', id: KR6d0155_T_000-0664c11, ed: T, 'n': 0664c11}
+  - {type: xml-element, offset: 351, content: '', id: pT46p0664c1101, name: p, role: open, attrs: {'xml:id': pT46p0664c1101}}
+  - {type: indent, offset: 351, content: 　, id: KR6d0155_T_000-bkkind48}
+  - {type: indent, offset: 351, content: 　, id: KR6d0155_T_000-bkkind49}
+  - {type: variant, offset: 351, length: 1, content: 害, 甲: 害也}
+  - {type: variant, offset: 351, length: 1, content: 役, 甲: 沒}
+  - {type: xml-element, offset: 359, content: '', id: pT46p0664c1101_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1101}}
+  - {type: line-break, offset: 359, content: '', id: KR6d0155_T_000-0664c12, ed: T, 'n': 0664c12}
+  - {type: xml-element, offset: 359, content: '', id: pT46p0664c1201, name: p, role: open, attrs: {'xml:id': pT46p0664c1201}}
+  - {type: indent, offset: 359, content: 　, id: KR6d0155_T_000-bkkind50}
+  - {type: indent, offset: 359, content: 　, id: KR6d0155_T_000-bkkind51}
+  - {type: xml-element, offset: 368, content: '', id: pT46p0664c1201_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1201}}
+  - {type: line-break, offset: 368, content: '', id: KR6d0155_T_000-0664c13, ed: T, 'n': 0664c13}
+  - {type: xml-element, offset: 368, content: '', id: pT46p0664c1301, name: p, role: open, attrs: {'xml:id': pT46p0664c1301}}
+  - {type: indent, offset: 368, content: 　, id: KR6d0155_T_000-bkkind52}
+  - {type: indent, offset: 368, content: 　, id: KR6d0155_T_000-bkkind53}
+  - {type: variant, offset: 369, length: 1, content: 也, 甲: ''}
+  - {type: xml-element, offset: 377, content: '', id: pT46p0664c1301_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1301}}
+  - {type: line-break, offset: 377, content: '', id: KR6d0155_T_000-0664c14, ed: T, 'n': 0664c14}
+  - {type: xml-element, offset: 377, content: '', id: pT46p0664c1401, name: p, role: open, attrs: {'xml:id': pT46p0664c1401}}
+  - {type: indent, offset: 377, content: 　, id: KR6d0155_T_000-bkkind54}
+  - {type: indent, offset: 377, content: 　, id: KR6d0155_T_000-bkkind55}
+  - {type: xml-element, offset: 387, content: '', id: pT46p0664c1401_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1401}}
+  - {type: line-break, offset: 387, content: '', id: KR6d0155_T_000-0664c15, ed: T, 'n': 0664c15}
+  - {type: xml-element, offset: 387, content: '', id: pT46p0664c1501, name: p, role: open, attrs: {'xml:id': pT46p0664c1501}}
+  - {type: indent, offset: 387, content: 　, id: KR6d0155_T_000-bkkind56}
+  - {type: indent, offset: 387, content: 　, id: KR6d0155_T_000-bkkind57}
+  - {type: xml-element, offset: 397, content: '', id: pT46p0664c1501_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1501}}
+  - {type: line-break, offset: 397, content: '', id: KR6d0155_T_000-0664c16, ed: T, 'n': 0664c16}
+  - {type: xml-element, offset: 397, content: '', id: pT46p0664c1601, name: p, role: open, attrs: {'xml:id': pT46p0664c1601}}
+  - {type: indent, offset: 397, content: 　, id: KR6d0155_T_000-bkkind58}
+  - {type: indent, offset: 397, content: 　, id: KR6d0155_T_000-bkkind59}
+  - {type: variant, offset: 401, length: 1, content: 步, 甲: 戲}
+  - {type: xml-element, offset: 406, content: '', id: pT46p0664c1601_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1601}}
+  - {type: line-break, offset: 406, content: '', id: KR6d0155_T_000-0664c17, ed: T, 'n': 0664c17}
+  - {type: xml-element, offset: 406, content: '', id: pT46p0664c1701, name: p, role: open, attrs: {'xml:id': pT46p0664c1701}}
+  - {type: indent, offset: 406, content: 　, id: KR6d0155_T_000-bkkind60}
+  - {type: indent, offset: 406, content: 　, id: KR6d0155_T_000-bkkind61}
+  - {type: variant, offset: 407, length: 1, content: 步, 甲: 戲}
+  - {type: variant, offset: 410, length: 3, content: 二十二, 甲: 二十一}
+  - {type: xml-element, offset: 416, content: '', id: pT46p0664c1701_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1701}}
+  - {type: line-break, offset: 416, content: '', id: KR6d0155_T_000-0664c18, ed: T, 'n': 0664c18}
+  - {type: xml-element, offset: 416, content: '', id: pT46p0664c1801, name: p, role: open, attrs: {'xml:id': pT46p0664c1801}}
+  - {type: indent, offset: 416, content: 　, id: KR6d0155_T_000-bkkind62}
+  - {type: indent, offset: 416, content: 　, id: KR6d0155_T_000-bkkind63}
+  - {type: variant, offset: 417, length: 1, content: 行, 甲: 行之}
+  - {type: xml-element, offset: 424, content: '', id: pT46p0664c1801_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1801}}
+  - {type: line-break, offset: 424, content: '', id: KR6d0155_T_000-0664c19, ed: T, 'n': 0664c19}
+  - {type: xml-element, offset: 424, content: '', id: pT46p0664c1901, name: p, role: open, attrs: {'xml:id': pT46p0664c1901}}
+  - {type: indent, offset: 424, content: 　, id: KR6d0155_T_000-bkkind64}
+  - {type: indent, offset: 424, content: 　, id: KR6d0155_T_000-bkkind65}
+  - {type: xml-element, offset: 436, content: '', id: pT46p0664c1901_end, name: p, role: close, attrs: {'xml:id': pT46p0664c1901}}
+  - {type: line-break, offset: 436, content: '', id: KR6d0155_T_000-0664c20, ed: T, 'n': 0664c20}
+  - {type: xml-element, offset: 436, content: '', id: pT46p0664c2001, name: p, role: open, attrs: {'xml:id': pT46p0664c2001}}
+  - {type: indent, offset: 436, content: 　, id: KR6d0155_T_000-bkkind66}
+  - {type: indent, offset: 436, content: 　, id: KR6d0155_T_000-bkkind67}
+  - {type: variant, offset: 438, length: 2, content: 先從, 甲: ''}
+  - {type: variant, offset: 444, length: 1, content: 攝, 甲: 懾}
+  - {type: xml-element, offset: 446, content: '', id: pT46p0664c2001_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2001}}
+  - {type: line-break, offset: 446, content: '', id: KR6d0155_T_000-0664c21, ed: T, 'n': 0664c21}
+  - {type: xml-element, offset: 446, content: '', id: pT46p0664c2101, name: p, role: open, attrs: {'xml:id': pT46p0664c2101}}
+  - {type: indent, offset: 446, content: 　, id: KR6d0155_T_000-bkkind68}
+  - {type: xml-element, offset: 450, content: '', id: pT46p0664c2101_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2101}}
+  - {type: line-break, offset: 450, content: '', id: KR6d0155_T_000-0664c22, ed: T, 'n': 0664c22}
+  - {type: xml-element, offset: 450, content: '', id: pT46p0664c2201, name: p, role: open, attrs: {'xml:id': pT46p0664c2201}}
+  - {type: indent, offset: 450, content: 　, id: KR6d0155_T_000-bkkind69}
+  - {type: indent, offset: 450, content: 　, id: KR6d0155_T_000-bkkind70}
+  - {type: variant, offset: 457, length: 1, content: 辯, 甲: 辨}
+  - {type: xml-element, offset: 458, content: '', id: pT46p0664c2201_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2201}}
+  - {type: line-break, offset: 458, content: '', id: KR6d0155_T_000-0664c23, ed: T, 'n': 0664c23}
+  - {type: xml-element, offset: 458, content: '', id: pT46p0664c2301, name: p, role: open, attrs: {'xml:id': pT46p0664c2301}}
+  - {type: indent, offset: 458, content: 　, id: KR6d0155_T_000-bkkind71}
+  - {type: indent, offset: 458, content: 　, id: KR6d0155_T_000-bkkind72}
+  - {type: variant, offset: 461, length: 1, content: 二, 甲: 有二}
+  - {type: variant, offset: 463, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: xml-element, offset: 467, content: '', id: pT46p0664c2301_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2301}}
+  - {type: line-break, offset: 467, content: '', id: KR6d0155_T_000-0664c24, ed: T, 'n': 0664c24}
+  - {type: xml-element, offset: 467, content: '', id: pT46p0664c2401, name: p, role: open, attrs: {'xml:id': pT46p0664c2401}}
+  - {type: indent, offset: 467, content: 　, id: KR6d0155_T_000-bkkind73}
+  - {type: indent, offset: 467, content: 　, id: KR6d0155_T_000-bkkind74}
+  - {type: xml-element, offset: 477, content: '', id: pT46p0664c2401_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2401}}
+  - {type: line-break, offset: 477, content: '', id: KR6d0155_T_000-0664c25, ed: T, 'n': 0664c25}
+  - {type: xml-element, offset: 477, content: '', id: pT46p0664c2501, name: p, role: open, attrs: {'xml:id': pT46p0664c2501}}
+  - {type: indent, offset: 477, content: 　, id: KR6d0155_T_000-bkkind75}
+  - {type: indent, offset: 477, content: 　, id: KR6d0155_T_000-bkkind76}
+  - {type: xml-element, offset: 487, content: '', id: pT46p0664c2501_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2501}}
+  - {type: line-break, offset: 487, content: '', id: KR6d0155_T_000-0664c26, ed: T, 'n': 0664c26}
+  - {type: xml-element, offset: 487, content: '', id: pT46p0664c2601, name: p, role: open, attrs: {'xml:id': pT46p0664c2601}}
+  - {type: indent, offset: 487, content: 　, id: KR6d0155_T_000-bkkind77}
+  - {type: indent, offset: 487, content: 　, id: KR6d0155_T_000-bkkind78}
+  - {type: variant, offset: 487, length: 1, content: 步, 甲: 戲}
+  - {type: xml-element, offset: 496, content: '', id: pT46p0664c2601_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2601}}
+  - {type: line-break, offset: 496, content: '', id: KR6d0155_T_000-0664c27, ed: T, 'n': 0664c27}
+  - {type: xml-element, offset: 496, content: '', id: pT46p0664c2701, name: p, role: open, attrs: {'xml:id': pT46p0664c2701}}
+  - {type: indent, offset: 496, content: 　, id: KR6d0155_T_000-bkkind79}
+  - {type: indent, offset: 496, content: 　, id: KR6d0155_T_000-bkkind80}
+  - {type: variant, offset: 502, length: 1, content: 辯, 甲: 辨}
+  - {type: xml-element, offset: 506, content: '', id: pT46p0664c2701_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2701}}
+  - {type: line-break, offset: 506, content: '', id: KR6d0155_T_000-0664c28, ed: T, 'n': 0664c28}
+  - {type: xml-element, offset: 506, content: '', id: pT46p0664c2801, name: p, role: open, attrs: {'xml:id': pT46p0664c2801}}
+  - {type: indent, offset: 506, content: 　, id: KR6d0155_T_000-bkkind81}
+  - {type: indent, offset: 506, content: 　, id: KR6d0155_T_000-bkkind82}
+  - {type: variant, offset: 510, length: 1, content: 自, 甲: 者}
+  - {type: variant, offset: 511, length: 1, content: 如, 甲: 如服}
+  - {type: xml-element, offset: 515, content: '', id: pT46p0664c2801_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2801}}
+  - {type: line-break, offset: 515, content: '', id: KR6d0155_T_000-0664c29, ed: T, 'n': 0664c29}
+  - {type: xml-element, offset: 515, content: '', id: pT46p0664c2901, name: p, role: open, attrs: {'xml:id': pT46p0664c2901}}
+  - {type: indent, offset: 515, content: 　, id: KR6d0155_T_000-bkkind83}
+  - {type: indent, offset: 515, content: 　, id: KR6d0155_T_000-bkkind84}
+  - {type: variant, offset: 520, length: 2, content: 死生, 甲: 生死}
+  - {type: xml-element, offset: 524, content: '', id: pT46p0664c2901_end, name: p, role: close, attrs: {'xml:id': pT46p0664c2901}}
+  - {type: page-break, offset: 524, content: '', id: KR6d0155_T_000-0665a, 'n': 0665a, ed: T, source_xml_id: T46.1925.0665a}
+  - {type: line-break, offset: 524, content: '', id: KR6d0155_T_000-0665a01, ed: T, 'n': 0665a01}
+  - {type: xml-element, offset: 524, content: '', id: pT46p0665a0101, name: p, role: open, attrs: {'xml:id': pT46p0665a0101}}
+  - {type: indent, offset: 524, content: 　, id: KR6d0155_T_000-bkkind85}
+  - {type: indent, offset: 524, content: 　, id: KR6d0155_T_000-bkkind86}
+  - {type: xml-element, offset: 528, content: '', id: pT46p0665a0101_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0101}}
+  - {type: line-break, offset: 528, content: '', id: KR6d0155_T_000-0665a02, ed: T, 'n': 0665a02}
+  - {type: xml-element, offset: 528, content: '', id: pT46p0665a0201, name: p, role: open, attrs: {'xml:id': pT46p0665a0201}}
+  - {type: indent, offset: 528, content: 　, id: KR6d0155_T_000-bkkind87}
+  - {type: indent, offset: 528, content: 　, id: KR6d0155_T_000-bkkind88}
+  - {type: xml-element, offset: 538, content: '', id: pT46p0665a0201_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0201}}
+  - {type: line-break, offset: 538, content: '', id: KR6d0155_T_000-0665a03, ed: T, 'n': 0665a03}
+  - {type: xml-element, offset: 538, content: '', id: pT46p0665a0301, name: p, role: open, attrs: {'xml:id': pT46p0665a0301}}
+  - {type: indent, offset: 538, content: 　, id: KR6d0155_T_000-bkkind89}
+  - {type: indent, offset: 538, content: 　, id: KR6d0155_T_000-bkkind90}
+  - {type: xml-element, offset: 548, content: '', id: pT46p0665a0301_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0301}}
+  - {type: line-break, offset: 548, content: '', id: KR6d0155_T_000-0665a04, ed: T, 'n': 0665a04}
+  - {type: xml-element, offset: 548, content: '', id: pT46p0665a0401, name: p, role: open, attrs: {'xml:id': pT46p0665a0401}}
+  - {type: indent, offset: 548, content: 　, id: KR6d0155_T_000-bkkind91}
+  - {type: indent, offset: 548, content: 　, id: KR6d0155_T_000-bkkind92}
+  - {type: xml-element, offset: 556, content: '', id: pT46p0665a0401_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0401}}
+  - {type: line-break, offset: 556, content: '', id: KR6d0155_T_000-0665a05, ed: T, 'n': 0665a05}
+  - {type: xml-element, offset: 556, content: '', id: pT46p0665a0501, name: p, role: open, attrs: {'xml:id': pT46p0665a0501}}
+  - {type: indent, offset: 556, content: 　, id: KR6d0155_T_000-bkkind93}
+  - {type: indent, offset: 556, content: 　, id: KR6d0155_T_000-bkkind94}
+  - {type: variant, offset: 563, length: 1, content: 二, 甲: 三}
+  - {type: xml-element, offset: 566, content: '', id: pT46p0665a0501_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0501}}
+  - {type: line-break, offset: 566, content: '', id: KR6d0155_T_000-0665a06, ed: T, 'n': 0665a06}
+  - {type: xml-element, offset: 566, content: '', id: pT46p0665a0601, name: p, role: open, attrs: {'xml:id': pT46p0665a0601}}
+  - {type: indent, offset: 566, content: 　, id: KR6d0155_T_000-bkkind95}
+  - {type: indent, offset: 566, content: 　, id: KR6d0155_T_000-bkkind96}
+  - {type: xml-element, offset: 575, content: '', id: pT46p0665a0601_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0601}}
+  - {type: line-break, offset: 575, content: '', id: KR6d0155_T_000-0665a07, ed: T, 'n': 0665a07}
+  - {type: xml-element, offset: 575, content: '', id: pT46p0665a0701, name: p, role: open, attrs: {'xml:id': pT46p0665a0701}}
+  - {type: indent, offset: 575, content: 　, id: KR6d0155_T_000-bkkind97}
+  - {type: indent, offset: 575, content: 　, id: KR6d0155_T_000-bkkind98}
+  - {type: xml-element, offset: 583, content: '', id: pT46p0665a0701_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0701}}
+  - {type: line-break, offset: 583, content: '', id: KR6d0155_T_000-0665a08, ed: T, 'n': 0665a08}
+  - {type: xml-element, offset: 583, content: '', id: pT46p0665a0801, name: p, role: open, attrs: {'xml:id': pT46p0665a0801}}
+  - {type: indent, offset: 583, content: 　, id: KR6d0155_T_000-bkkind99}
+  - {type: variant, offset: 583, length: 1, content: 簡, 甲: 簡云云}
+  - {type: xml-element, offset: 587, content: '', id: pT46p0665a0801_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0801}}
+  - {type: line-break, offset: 587, content: '', id: KR6d0155_T_000-0665a09, ed: T, 'n': 0665a09}
+  - {type: xml-element, offset: 587, content: '', id: pT46p0665a0901, name: p, role: open, attrs: {'xml:id': pT46p0665a0901}}
+  - {type: indent, offset: 587, content: 　, id: KR6d0155_T_000-bkkind100}
+  - {type: indent, offset: 587, content: 　, id: KR6d0155_T_000-bkkind101}
+  - {type: variant, offset: 587, length: 1, content: 如, 甲: 如人}
+  - {type: xml-element, offset: 597, content: '', id: pT46p0665a0901_end, name: p, role: close, attrs: {'xml:id': pT46p0665a0901}}
+  - {type: line-break, offset: 597, content: '', id: KR6d0155_T_000-0665a10, ed: T, 'n': 0665a10}
+  - {type: xml-element, offset: 597, content: '', id: pT46p0665a1001, name: p, role: open, attrs: {'xml:id': pT46p0665a1001}}
+  - {type: indent, offset: 597, content: 　, id: KR6d0155_T_000-bkkind102}
+  - {type: indent, offset: 597, content: 　, id: KR6d0155_T_000-bkkind103}
+  - {type: variant, offset: 601, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: variant, offset: 602, length: 1, content: 昧, 甲: 昧能}
+  - {type: xml-element, offset: 608, content: '', id: pT46p0665a1001_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1001}}
+  - {type: line-break, offset: 608, content: '', id: KR6d0155_T_000-0665a11, ed: T, 'n': 0665a11}
+  - {type: xml-element, offset: 608, content: '', id: pT46p0665a1101, name: p, role: open, attrs: {'xml:id': pT46p0665a1101}}
+  - {type: indent, offset: 608, content: 　, id: KR6d0155_T_000-bkkind104}
+  - {type: indent, offset: 608, content: 　, id: KR6d0155_T_000-bkkind105}
+  - {type: xml-element, offset: 616, content: '', id: pT46p0665a1101_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1101}}
+  - {type: line-break, offset: 616, content: '', id: KR6d0155_T_000-0665a12, ed: T, 'n': 0665a12}
+  - {type: xml-element, offset: 616, content: '', id: pT46p0665a1201, name: p, role: open, attrs: {'xml:id': pT46p0665a1201}}
+  - {type: indent, offset: 616, content: 　, id: KR6d0155_T_000-bkkind106}
+  - {type: indent, offset: 616, content: 　, id: KR6d0155_T_000-bkkind107}
+  - {type: variant, offset: 619, length: 1, content: 世, 甲: 世間}
+  - {type: xml-element, offset: 624, content: '', id: pT46p0665a1201_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1201}}
+  - {type: line-break, offset: 624, content: '', id: KR6d0155_T_000-0665a13, ed: T, 'n': 0665a13}
+  - {type: xml-element, offset: 624, content: '', id: pT46p0665a1301, name: p, role: open, attrs: {'xml:id': pT46p0665a1301}}
+  - {type: indent, offset: 624, content: 　, id: KR6d0155_T_000-bkkind108}
+  - {type: indent, offset: 624, content: 　, id: KR6d0155_T_000-bkkind109}
+  - {type: xml-element, offset: 634, content: '', id: KR6d0155_T_000-bkkxmlele7, name: note, role: open, attrs: {place: inline}}
+  - {type: xml-element, offset: 640, content: '', id: KR6d0155_T_000-bkkxmlele8, name: note, role: close, attrs: {place: inline}}
+  - {type: xml-element, offset: 640, content: '', id: pT46p0665a1301_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1301}}
+  - {type: line-break, offset: 640, content: '', id: KR6d0155_T_000-0665a14, ed: T, 'n': 0665a14}
+  - {type: xml-element, offset: 640, content: '', id: pT46p0665a1401, name: p, role: open, attrs: {'xml:id': pT46p0665a1401}}
+  - {type: indent, offset: 640, content: 　, id: KR6d0155_T_000-bkkind110}
+  - {type: indent, offset: 640, content: 　, id: KR6d0155_T_000-bkkind111}
+  - {type: substitution, offset: 643, original: 辯, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4109}}
+  - {type: variant, offset: 649, length: 1, content: 集, ？: 聚}
+  - {type: xml-element, offset: 650, content: '', id: pT46p0665a1401_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1401}}
+  - {type: line-break, offset: 650, content: '', id: KR6d0155_T_000-0665a15, ed: T, 'n': 0665a15}
+  - {type: xml-element, offset: 650, content: '', id: pT46p0665a1501, name: p, role: open, attrs: {'xml:id': pT46p0665a1501}}
+  - {type: indent, offset: 650, content: 　, id: KR6d0155_T_000-bkkind112}
+  - {type: indent, offset: 650, content: 　, id: KR6d0155_T_000-bkkind113}
+  - {type: variant, offset: 650, length: 1, content: 中, 甲: 是中}
+  - {type: xml-element, offset: 658, content: '', id: pT46p0665a1501_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1501}}
+  - {type: line-break, offset: 658, content: '', id: KR6d0155_T_000-0665a16, ed: T, 'n': 0665a16}
+  - {type: xml-element, offset: 658, content: '', id: pT46p0665a1601, name: p, role: open, attrs: {'xml:id': pT46p0665a1601}}
+  - {type: indent, offset: 658, content: 　, id: KR6d0155_T_000-bkkind114}
+  - {type: indent, offset: 658, content: 　, id: KR6d0155_T_000-bkkind115}
+  - {type: variant, offset: 664, length: 1, content: 禮, 甲: 禮拜}
+  - {type: xml-element, offset: 668, content: '', id: pT46p0665a1601_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1601}}
+  - {type: line-break, offset: 668, content: '', id: KR6d0155_T_000-0665a17, ed: T, 'n': 0665a17}
+  - {type: xml-element, offset: 668, content: '', id: pT46p0665a1701, name: p, role: open, attrs: {'xml:id': pT46p0665a1701}}
+  - {type: indent, offset: 668, content: 　, id: KR6d0155_T_000-bkkind116}
+  - {type: indent, offset: 668, content: 　, id: KR6d0155_T_000-bkkind117}
+  - {type: xml-element, offset: 679, content: '', id: pT46p0665a1701_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1701}}
+  - {type: line-break, offset: 679, content: '', id: KR6d0155_T_000-0665a18, ed: T, 'n': 0665a18}
+  - {type: xml-element, offset: 679, content: '', id: pT46p0665a1801, name: p, role: open, attrs: {'xml:id': pT46p0665a1801}}
+  - {type: indent, offset: 679, content: 　, id: KR6d0155_T_000-bkkind118}
+  - {type: indent, offset: 679, content: 　, id: KR6d0155_T_000-bkkind119}
+  - {type: xml-element, offset: 689, content: '', id: pT46p0665a1801_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1801}}
+  - {type: line-break, offset: 689, content: '', id: KR6d0155_T_000-0665a19, ed: T, 'n': 0665a19}
+  - {type: xml-element, offset: 689, content: '', id: pT46p0665a1901, name: p, role: open, attrs: {'xml:id': pT46p0665a1901}}
+  - {type: indent, offset: 689, content: 　, id: KR6d0155_T_000-bkkind120}
+  - {type: indent, offset: 689, content: 　, id: KR6d0155_T_000-bkkind121}
+  - {type: xml-element, offset: 699, content: '', id: pT46p0665a1901_end, name: p, role: close, attrs: {'xml:id': pT46p0665a1901}}
+  - {type: line-break, offset: 699, content: '', id: KR6d0155_T_000-0665a20, ed: T, 'n': 0665a20}
+  - {type: xml-element, offset: 699, content: '', id: pT46p0665a2001, name: p, role: open, attrs: {'xml:id': pT46p0665a2001}}
+  - {type: indent, offset: 699, content: 　, id: KR6d0155_T_000-bkkind122}
+  - {type: indent, offset: 699, content: 　, id: KR6d0155_T_000-bkkind123}
+  - {type: variant, offset: 707, length: 1, content: 辯, 甲: 辨}
+  - {type: xml-element, offset: 709, content: '', id: pT46p0665a2001_end, name: p, role: close, attrs: {'xml:id': pT46p0665a2001}}
+  - {type: line-break, offset: 709, content: '', id: KR6d0155_T_000-0665a21, ed: T, 'n': 0665a21}
+  - {type: xml-element, offset: 709, content: '', id: pT46p0665a2101, name: p, role: open, attrs: {'xml:id': pT46p0665a2101}}
+  - {type: indent, offset: 709, content: 　, id: KR6d0155_T_000-bkkind124}
+  - {type: indent, offset: 709, content: 　, id: KR6d0155_T_000-bkkind125}
+  - {type: variant, offset: 711, length: 1, content: 門, 甲: ''}
+  - {type: variant, offset: 712, length: 1, content: 受, 甲: ''}
+  - {type: variant, offset: 713, length: 2, content: 入名, 甲: 名入}
+  - {type: xml-element, offset: 719, content: '', id: pT46p0665a2101_end, name: p, role: close, attrs: {'xml:id': pT46p0665a2101}}
+  - {type: line-break, offset: 719, content: '', id: KR6d0155_T_000-0665a22, ed: T, 'n': 0665a22}
+  - {type: xml-element, offset: 719, content: '', id: pT46p0665a2201, name: p, role: open, attrs: {'xml:id': pT46p0665a2201}}
+  - {type: indent, offset: 719, content: 　, id: KR6d0155_T_000-bkkind126}
+  - {type: indent, offset: 719, content: 　, id: KR6d0155_T_000-bkkind127}
+  - {type: variant, offset: 720, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: xml-element, offset: 727, content: '', id: pT46p0665a2201_end, name: p, role: close, attrs: {'xml:id': pT46p0665a2201}}
+  - {type: page-break, offset: 727, content: '', id: KR6d0155_T_000-0665b, 'n': 0665b, ed: T, source_xml_id: T46.1925.0665b}
+  - {type: line-break, offset: 727, content: '', id: KR6d0155_T_000-0665b01, ed: T, 'n': 0665b01}
+  - {type: line-break, offset: 727, content: '', id: KR6d0155_T_000-0665b02, ed: T, 'n': 0665b02}
+  - {type: variant, offset: 733, length: 1, content: 明, 甲: 明道諦者}
+  - {type: variant, offset: 734, length: 1, content: 已, 甲: 色}
+  - {type: variant, offset: 760, length: 1, content: 此, 甲: 是}
+  - {type: variant, offset: 779, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 782, length: 1, content: 此, 甲: 是}
+  - {type: variant, offset: 796, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 799, length: 1, content: 土, 甲: ''}
+  - {type: variant, offset: 801, length: 2, content: 計校, 甲: 校計}
+  - {type: variant, offset: 814, length: 1, content: 道, 甲: ''}
+  - {type: variant, offset: 817, length: 1, content: 持, 甲: 能持}
+  - {type: variant, offset: 837, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: variant, offset: 839, length: 1, content: 那, 甲: 那般那}
+  - {type: variant, offset: 839, length: 1, content: 根, 甲: 根心}
+  - {type: variant, offset: 843, length: 2, content: 不令, 甲: 令不}
+  - {type: variant, offset: 859, length: 1, content: 滅, 甲: 及}
+  - {type: variant, offset: 864, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 891, length: 2, content: 離合, 甲: 合離}
+  - {type: variant, offset: 924, length: 1, content: 觸, 甲: 觸之}
+  - {type: variant, offset: 936, length: 1, content: 大, 甲: ''}
+  - {type: variant, offset: 938, length: 1, content: 度, 甲: ''}
+  - {type: variant, offset: 941, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 969, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1016, length: 3, content: 濁若清, 甲: 清若濁}
+  - {type: variant, offset: 1032, length: 1, content: 我, 甲: 我行}
+  - {type: variant, offset: 1033, length: 1, content: 尼, 甲: 尼者}
+  - {type: variant, offset: 1047, length: 1, content: 故, 甲: 故名}
+  - {type: variant, offset: 1068, length: 1, content: 漏, 甲: 漏患}
+  - {type: variant, offset: 1079, length: 1, content: 知, 甲: 知色}
+  - {type: variant, offset: 1090, length: 1, content: 壽, 甲: ''}
+  - {type: variant, offset: 1134, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1142, length: 1, content: 陀, 甲: 旋陀}
+  - {type: variant, offset: 1145, length: 5, content: 威德陀羅尼, 甲: 隨地觀陀羅尼}
+  - {type: variant, offset: 1150, length: 6, content: 隨地觀陀羅尼, 甲: 威德陀羅尼}
+  - {type: variant, offset: 1160, length: 1, content: 涅, 甲: 觀涅}
+  - {type: variant, offset: 1160, length: 1, content: 尼, 甲: 尼淨音陀羅尼}
+  - {type: variant, offset: 1192, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1197, length: 1, content: 廣, 甲: 若廣}
+  - {type: variant, offset: 1231, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1289, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1298, length: 1, content: 亦, 甲: 亦爾}
+  - {type: variant, offset: 1298, length: 1, content: 接, 甲: 攝}
+  - {type: variant, offset: 1313, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1334, length: 1, content: 接, 甲: 攝}
+  - {type: variant, offset: 1363, length: 1, content: 法, 甲: 法也}
+  - {type: variant, offset: 1394, length: 1, content: 是, 甲: 是名}
+  - {type: variant, offset: 1401, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1415, length: 1, content: 以, 甲: 為}
+  - {type: variant, offset: 1432, length: 1, content: 至, 甲: 至死}
+  - {type: variant, offset: 1465, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 1471, length: 1, content: 物, 甲: 施}
+  - {type: variant, offset: 1551, length: 1, content: 未, 甲: 永}
+  - {type: variant, offset: 1558, length: 1, content: 業, 甲: 業盡}
+  - {type: variant, offset: 1566, length: 1, content: 五, 甲: 為五}
+  - {type: variant, offset: 1568, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1574, length: 1, content: 得, 甲: 得住}
+  - {type: variant, offset: 1608, length: 1, content: 識, 甲: ''}
+  - {type: variant, offset: 1616, length: 1, content: 則, 甲: ''}
+  - {type: variant, offset: 1632, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1642, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1643, length: 8, content: 同事益物。名為攝也, 甲: 名為同事攝}
+  - {type: variant, offset: 1677, length: 1, content: 樂, 甲: 樂息則}
+  - {type: variant, offset: 1681, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1702, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1704, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 1705, length: 1, content: 四, 甲: ''}
+  - {type: variant, offset: 1711, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 1715, length: 2, content: 觀覺, 甲: 覺觀}
+  - {type: variant, offset: 1720, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 1724, length: 1, content: 成, 甲: 成就}
+  - {type: variant, offset: 1761, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 1784, length: 5, content: 意為意識。此, 甲: ''}
+  - {type: variant, offset: 1807, length: 1, content: 喜, 甲: 喜則}
+  - {type: variant, offset: 1827, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 1852, length: 1, content: 就, 甲: 就也}
+  - {type: variant, offset: 1855, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 1859, length: 1, content: 處, 甲: 處也}
+  - {type: variant, offset: 1886, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 1911, length: 1, content: 在, 甲: 一在}
+  - {type: variant, offset: 1921, length: 1, content: 戒, 甲: 戒及}
+  - {type: variant, offset: 1963, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 1966, length: 1, content: 名, 甲: 云}
+  - {type: variant, offset: 1994, length: 1, content: 法, 甲: 法內法}
+  - {type: variant, offset: 2055, length: 1, content: 場, 甲: 場也}
+  - {type: variant, offset: 2130, length: 1, content: 禪, 甲: 界}
+  - {type: variant, offset: 2150, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2160, length: 1, content: 五, 甲: ''}
+  - {type: variant, offset: 2175, length: 1, content: 法, 甲: 法為}
+  - {type: variant, offset: 2180, length: 1, content: 有, 甲: 有所}
+  - {type: variant, offset: 2211, length: 1, content: 何, 甲: 何名}
+  - {type: variant, offset: 2218, length: 1, content: 滅, 大: 慈}
+  - {type: variant, offset: 2226, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2243, length: 1, content: 疑, 甲: 癡}
+  - {type: variant, offset: 2278, length: 1, content: 為, 甲: 名為}
+  - {type: variant, offset: 2298, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2323, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2414, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2446, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2448, length: 1, content: 意, 甲: 意分是為心如意}
+  - {type: variant, offset: 2460, length: 1, content: 動, 甲: 所動}
+  - {type: variant, offset: 2469, length: 1, content: 分, 甲: 分是為思惟如意足}
+  - {type: variant, offset: 2483, length: 1, content: 自, 甲: 自在化}
+  - {type: variant, offset: 2502, length: 1, content: 之, 甲: 之通名勝處者此觀緣約勝境而得名}
+  - {type: variant, offset: 2503, length: 1, content: 計, 甲: 計我}
+  - {type: variant, offset: 2504, length: 1, content: 大, 甲: ''}
+  - {type: variant, offset: 2524, length: 1, content: 自, 甲: 能自}
+  - {type: variant, offset: 2525, length: 1, content: 化, 甲: 在化}
+  - {type: variant, offset: 2529, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2535, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2553, length: 1, content: 者, 甲: 者也}
+  - {type: variant, offset: 2561, length: 1, content: 少, 甲: 如}
+  - {type: variant, offset: 2679, length: 1, content: 言, 甲: 名}
+  - {type: variant, offset: 2738, length: 1, content: 動, 甲: 動地}
+  - {type: variant, offset: 2763, length: 1, content: 名, 甲: 是為}
+  - {type: variant, offset: 2792, length: 1, content: 辦, 甲: 辨}
+  - {type: variant, offset: 2825, length: 1, content: 辯, 甲: 智}
+  - {type: variant, offset: 2841, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2858, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2872, length: 2, content: 扼纏, 甲: 軛縛}
+  - {type: variant, offset: 2887, length: 1, content: 二, 甲: ''}
+  - {type: variant, offset: 2889, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: variant, offset: 2915, length: 1, content: 合, 甲: 合則}
+  - {type: variant, offset: 2926, length: 1, content: 辦, 甲: 辨}
+  - {type: variant, offset: 2969, length: 1, content: 沈, 甲: 鴆}
+  - {type: variant, offset: 2979, length: 1, content: 沈, 甲: 鴆}
+  - {type: variant, offset: 3037, length: 1, content: 處, 甲: ''}
+  - {type: variant, offset: 3039, length: 1, content: 次, 甲: 次四}
+  - {type: variant, offset: 3049, length: 1, content: 名, 甲: 名也}
+  - {type: variant, offset: 3073, length: 2, content: 言語, 甲: 語言}
+  - {type: variant, offset: 3087, length: 1, content: 次, 甲: 次四}
+  - {type: variant, offset: 3089, length: 1, content: 量, 甲: 量心}
+  - {type: variant, offset: 3118, length: 4, content: 非學非無, 甲: ''}
+  - {type: variant, offset: 3143, length: 1, content: 暖, 甲: 煖}
+  - {type: variant, offset: 3145, length: 2, content: 頂法, 甲: ''}
+  - {type: variant, offset: 3147, length: 1, content: 使, 甲: 使徧}
+  - {type: variant, offset: 3154, length: 1, content: 學, 甲: 無學}
+  - {type: variant, offset: 3176, length: 1, content: 無, 甲: 非學非無}
+  - {type: variant, offset: 3195, length: 1, content: 學, 甲: 學智}
+  - {type: variant, offset: 3199, length: 1, content: 色, 甲: ''}
+  - {type: variant, offset: 3216, length: 1, content: 三, 甲: 三覺}
+  - {type: variant, offset: 3223, length: 1, content: 色, 甲: ''}
+  - {type: variant, offset: 3225, length: 1, content: 盈, 甲: 楹}
+  - {type: variant, offset: 3232, length: 1, content: 是, 甲: 是名}
+  - {type: variant, offset: 3247, length: 1, content: 色, 甲: 也}
+  - {type: variant, offset: 3255, length: 1, content: 分, 甲: 分也}
+  - {type: variant, offset: 3260, length: 1, content: 益, 甲: ''}
+  - {type: variant, offset: 3278, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 3296, length: 1, content: 三, 甲: ''}
+  - {type: variant, offset: 3331, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 3346, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 3369, length: 1, content: 蓋, 甲: 蓋也}
+  - {type: variant, offset: 3381, length: 1, content: 故, 甲: ''}
+  - {type: variant, offset: 3416, length: 1, content: 地, 甲: 地也}
+  - {type: variant, offset: 3486, length: 1, content: 縱, 甲: 從}
+  - {type: variant, offset: 3503, length: 1, content: 勤, 甲: ''}
+  - {type: variant, offset: 3514, length: 1, content: 雖, 甲: 離}
+  - {type: variant, offset: 3530, length: 1, content: 雖, 甲: 離}
+  - {type: variant, offset: 3571, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 3579, length: 1, content: 智, 甲: ''}
+  - {type: variant, offset: 3588, length: 1, content: 道, 甲: 道也}
+  - {type: variant, offset: 3603, length: 26, content: 一天眼通　二天耳通　三知他心通　四宿命通　五身如意通　六漏盡通, 甲: ''}
+  - {type: variant, offset: 3621, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 3633, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 3640, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 3685, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 3693, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: variant, offset: 3770, length: 2, content: 五鈍, 甲: ''}
+  - {type: variant, offset: 3797, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 3814, length: 2, content: 名姓, 甲: 姓名}
+  - {type: variant, offset: 3831, length: 1, content: 法, 甲: ''}
+  - {type: variant, offset: 3850, length: 1, content: 人, 甲: 人天}
+  - {type: variant, offset: 3898, length: 1, content: 業, 甲: 邪業}
+  - {type: variant, offset: 3921, length: 1, content: 作, 甲: 行}
+  - {type: variant, offset: 3922, length: 1, content: 所, 甲: ''}
+  - {type: variant, offset: 3925, length: 1, content: 解, 甲: 無相解}
+  - {type: variant, offset: 3926, length: 1, content: 脫, 甲: 脫門}
+  - {type: variant, offset: 3928, length: 1, content: 智, 甲: 智通}
+  - {type: variant, offset: 3957, length: 1, content: 隨, 甲: 墮}
+  - {type: variant, offset: 3970, length: 1, content: 名, 甲: 名之}
+  - {type: variant, offset: 3999, length: 2, content: 不作, 甲: 所作辨}
+  - {type: variant, offset: 4032, length: 1, content: 乖, 甲: 求}
+  - {type: variant, offset: 4050, length: 1, content: 進, 甲: 跡}
+  - {type: variant, offset: 4059, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4070, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4082, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4089, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4124, length: 1, content: 患, 甲: 慧}
+  - {type: variant, offset: 4147, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4160, length: 1, content: 初, 甲: 一初}
+  - {type: variant, offset: 4209, length: 1, content: 見, 甲: 見也}
+  - {type: variant, offset: 4221, length: 1, content: 二, 甲: 二二}
+  - {type: variant, offset: 4235, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 4246, length: 1, content: 識, 甲: 識也}
+  - {type: variant, offset: 4259, length: 1, content: 別, 甲: 別也}
+  - {type: variant, offset: 4270, length: 1, content: 三, 甲: 三三}
+  - {type: variant, offset: 4278, length: 1, content: 九, 甲: 九根}
+  - {type: variant, offset: 4284, length: 1, content: 四, 甲: 四四}
+  - {type: variant, offset: 4302, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4307, length: 2, content: 行心, 甲: 心行}
+  - {type: variant, offset: 4325, length: 1, content: 至, 甲: 經}
+  - {type: variant, offset: 4342, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4406, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4413, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4414, length: 1, content: 也, 甲: 之也}
+  - {type: variant, offset: 4419, length: 2, content: 纓絡, 甲: 瓔珞}
+  - {type: variant, offset: 4448, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4463, length: 1, content: 界, 甲: 界繫}
+  - {type: variant, offset: 4466, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4504, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4513, length: 1, content: 釋, 甲: 禪}
+  - {type: variant, offset: 4568, length: 1, content: 是, 甲: 是名}
+  - {type: variant, offset: 4593, length: 1, content: 理, 甲: 理也}
+  - {type: variant, offset: 4610, length: 1, content: 智, 甲: 智也}
+  - {type: variant, offset: 4614, length: 1, content: 心, 甲: 心之}
+  - {type: variant, offset: 4623, length: 1, content: 無, 甲: 時無}
+  - {type: variant, offset: 4631, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 4646, length: 1, content: 遠, 甲: 跡}
+  - {type: variant, offset: 4657, length: 1, content: 使, 甲: 使也}
+  - {type: variant, offset: 4684, length: 1, content: 除, 甲: ''}
+  - {type: variant, offset: 4691, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 4698, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4700, length: 2, content: 盡證, 甲: 證滅}
+  - {type: variant, offset: 4741, length: 1, content: 智, 甲: 知}
+  - {type: variant, offset: 4754, length: 1, content: 釋, 甲: 說}
+  - {type: variant, offset: 4763, length: 1, content: 處, 甲: 處觀}
+  - {type: variant, offset: 4764, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 4796, length: 1, content: 諦, 甲: 行}
+  - {type: variant, offset: 4798, length: 1, content: 不, 甲: 之}
+  - {type: variant, offset: 4807, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4809, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4875, length: 1, content: 盡, 甲: 盡也}
+  - {type: variant, offset: 4879, length: 1, content: 熟, 甲: 就}
+  - {type: variant, offset: 4893, length: 1, content: 支, 甲: 支時}
+  - {type: variant, offset: 5014, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5026, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5027, length: 1, content: 想, 甲: 想處從}
+  - {type: variant, offset: 5031, length: 1, content: 習, 甲: 集}
+  - {type: variant, offset: 5032, length: 1, content: 無, 甲: 先}
+  - {type: variant, offset: 5040, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 5063, length: 1, content: 出, 甲: 出也}
+  - {type: variant, offset: 5086, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5096, length: 1, content: 是, 甲: 是名}
+  - {type: variant, offset: 5098, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 5138, length: 1, content: 鬼, 甲: 鬼病}
+  - {type: variant, offset: 5159, length: 1, content: 禪, 甲: 禪時}
+  - {type: variant, offset: 5245, length: 1, content: 任, 甲: 住}
+  - {type: variant, offset: 5260, length: 1, content: 不, 甲: 壞解脫不}
+  - {type: variant, offset: 5271, length: 1, content: 脫, 甲: 脫思議解脫}
+  - {type: variant, offset: 5284, length: 1, content: 固, 甲: 固不牢固}
+  - {type: variant, offset: 5285, length: 1, content: 是, 甲: 受}
+  - {type: variant, offset: 5285, length: 1, content: 是, 甲: 是名}
+  - {type: variant, offset: 5290, length: 1, content: 言, 甲: 口}
+  - {type: variant, offset: 5300, length: 1, content: 口, 甲: ''}
+  - {type: variant, offset: 5308, length: 1, content: 知, 甲: 智}
+  - {type: variant, offset: 5310, length: 1, content: 變, 甲: 示}
+  - {type: variant, offset: 5330, length: 1, content: 變, 甲: 示}
+  - {type: variant, offset: 5415, length: 1, content: 有, 甲: 有也}
+  - {type: variant, offset: 5447, length: 1, content: 定, 甲: 定時}
+  - {type: variant, offset: 5513, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5519, length: 1, content: 佛, 甲: 佛也}
+  - {type: variant, offset: 5533, length: 1, content: 悲, 甲: 大悲}
+  - {type: variant, offset: 5554, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5562, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5647, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 5691, length: 1, content: 禪, 甲: 禪者}
+  - {type: variant, offset: 5713, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5734, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 5768, length: 2, content: 心於, 甲: 於心}
+  - {type: variant, offset: 5802, length: 1, content: 大, 甲: 大悲}
+  - {type: variant, offset: 5840, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5876, length: 1, content: 處, 甲: ''}
+  - {type: variant, offset: 5910, length: 1, content: 心, 甲: 心也}
+  - {type: variant, offset: 5925, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 5954, length: 1, content: 止, 甲: 正}
+  - {type: variant, offset: 5979, length: 1, content: 六, 甲: 五}
+  - {type: variant, offset: 5995, length: 1, content: 為, 甲: 謂}
+  - {type: variant, offset: 5995, length: 1, content: 王, 甲: 主}
+  - {type: variant, offset: 5996, length: 1, content: 眼, 甲: 眼法}
+  - {type: variant, offset: 6015, length: 1, content: 輻, 甲: 輻輞}
+  - {type: variant, offset: 6026, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 6040, length: 1, content: 色, 甲: 色法}
+  - {type: variant, offset: 6057, length: 1, content: 根, 甲: 跟}
+  - {type: variant, offset: 6071, length: 1, content: 小, 甲: ''}
+  - {type: variant, offset: 6084, length: 19, content: 樂。行於此法。心悅受於樂觸。是名為樂。云何名為, 甲: ''}
+  - {type: variant, offset: 6105, length: 1, content: 內, 甲: 內空}
+  - {type: variant, offset: 6173, length: 1, content: 愛, 甲: 受}
+  - {type: variant, offset: 6210, length: 1, content: 亦, 甲: 亦復}
+  - {type: variant, offset: 6216, length: 1, content: 定, 甲: 定也}
+  - {type: variant, offset: 6256, length: 1, content: 定, 甲: 定也}
+  - {type: variant, offset: 6309, length: 3, content: 有為法, 甲: ''}
+  - {type: variant, offset: 6316, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 6323, length: 2, content: 因緣, 甲: 辟支}
+  - {type: variant, offset: 6334, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 6352, length: 1, content: 定, 甲: 定也}
+  - {type: variant, offset: 6370, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 6394, length: 4, content: 此識亦識, 甲: 觀識亦非識非}
+  - {type: variant, offset: 6407, length: 1, content: 我, 甲: 我今}
+  - {type: variant, offset: 6410, length: 1, content: 求, 甲: 永}
+  - {type: variant, offset: 6433, length: 2, content: 想心, 甲: 心想}
+  - {type: variant, offset: 6479, length: 1, content: 想, 甲: 非想}
+  - {type: variant, offset: 6483, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 6513, length: 1, content: 可, 甲: ''}
+  - {type: variant, offset: 6524, length: 1, content: 若, 甲: 若有}
+  - {type: variant, offset: 6526, length: 1, content: 名, 甲: 名為}
+  - {type: variant, offset: 6539, length: 2, content: 無想, 甲: ''}
+  - {type: variant, offset: 6542, length: 1, content: 想, 甲: 相}
+  - {type: variant, offset: 6557, length: 4, content: 容儀備足, 甲: 識滿足}
+  - {type: variant, offset: 6562, length: 1, content: 散, 甲: ''}
+  - {type: variant, offset: 6564, length: 1, content: 靜, 甲: 靜處}
+  - {type: variant, offset: 6578, length: 1, content: 著, 甲: 食能}
+  - {type: variant, offset: 6600, length: 1, content: 後, 甲: 從}
+  - {type: variant, offset: 6640, length: 1, content: 緣, 大: 綠}
+  - {type: variant, offset: 6682, length: 1, content: 滅, 甲: 滅定}
+  - {type: variant, offset: 6762, length: 1, content: 其, 甲: 可}
+  - {type: variant, offset: 6840, length: 1, content: 緣, 甲: 緣相}
+  - {type: variant, offset: 6859, length: 1, content: 大, 甲: 分大}
+  - {type: variant, offset: 6915, length: 1, content: 可, 甲: 不可}
+  - {type: variant, offset: 7055, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 7114, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 7167, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 7174, length: 2, content: 好之, 甲: 而義}
+  - {type: variant, offset: 7217, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 7247, length: 1, content: 四, 甲: 匹}
+  - {type: variant, offset: 7262, length: 1, content: 巧, 甲: 行}
+  - {type: variant, offset: 7369, length: 1, content: 名, 甲: 故名}
+  - {type: variant, offset: 7415, length: 1, content: 中, 甲: 中見}
+  - {type: variant, offset: 7490, length: 1, content: 之, 甲: ''}
+  - {type: variant, offset: 7492, length: 1, content: 故, 甲: 故所}
+  - {type: variant, offset: 7512, length: 1, content: 性, 甲: 入性}
+  - {type: variant, offset: 7518, length: 1, content: 想, 甲: 相}
+  - {type: variant, offset: 7520, length: 1, content: 想, 甲: 相}
+  - {type: variant, offset: 7522, length: 1, content: 想, 甲: 相}
+  - {type: variant, offset: 7558, length: 1, content: 月, 甲: 月實}
+  - {type: variant, offset: 7568, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 7569, length: 1, content: 相, 甲: 相月}
+  - {type: variant, offset: 7592, length: 1, content: 故, 甲: 故名}
+  - {type: variant, offset: 7606, length: 1, content: 坦, 甲: 坦然}
+  - {type: variant, offset: 7621, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 7669, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 7688, length: 1, content: 彯, 甲: 縹}
+  - {type: variant, offset: 7715, length: 1, content: 舍, 甲: 舍等}
+  - {type: variant, offset: 7747, length: 1, content: 為, 甲: 無}
+  - {type: variant, offset: 7749, length: 1, content: 溪, 甲: 狹}
+  - {type: variant, offset: 7766, length: 1, content: 聲, 甲: 響}
+  - {type: variant, offset: 7911, length: 1, content: 轉, 甲: ''}
+  - {type: variant, offset: 8027, length: 1, content: 又, 甲: 亦}
+  - {type: variant, offset: 8065, length: 1, content: 如, 甲: ''}
+  - {type: variant, offset: 8365, length: 1, content: 主, 甲: 生}
+  - {type: variant, offset: 8410, length: 1, content: 化, 甲: 化也}
+  body: []
+  back: []
+hash: sha256:4678c689faf1072f1ed0c3ff2d100b50f6650b1e4622649b300a7b036fd0c6cd

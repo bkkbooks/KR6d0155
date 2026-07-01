@@ -1,0 +1,719 @@
+canonical_identifier: bkk:krp/KR6d0155/v1
+canonical_location: https://kanripo.org/bkk/KR6d0155/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法界次第初門
+  identifiers:
+    alt_id:
+    - T46n1925
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1925.xml
+    old_id: T46n1925
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: ？
+  label: ？
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0155_000.yaml, hash: 'sha256:d28f4fbb6b03925441c400729e05d874e62dc7fa7230f8214b2d8225c2b76b30'}
+  - {seq: 2, filename: KR6d0155_002.yaml, hash: 'sha256:c392b5f265ac4084ce787065e837c8ca9e7f6f37433cd95d9c61fe898ac80f5f'}
+  - {seq: 3, filename: KR6d0155_003.yaml, hash: 'sha256:73f74d52fbbca00a5324eca78997f34d8d35a815ffb11944405edc7c5112cd96'}
+  - {seq: 4, filename: KR6d0155_004.yaml, hash: 'sha256:29720a50bbe33d4d46f69b25132928b5a6f9fff9c23f4c5aa04122e89926da02'}
+  - {seq: 5, filename: KR6d0155_005.yaml, hash: 'sha256:e0fbdd294964f1ba9a9c0b9de7cb08e209fc9c7b2242f3ff62b6f88003909792'}
+  - {seq: 6, filename: KR6d0155_006.yaml, hash: 'sha256:cbc934dc3ac96d707381cafe8601af30cab2f42de9b749af530110da7f65e879'}
+  - {seq: 7, filename: KR6d0155_007.yaml, hash: 'sha256:33c62c07056c535329f3e3879310d36f1469d62ec82bfdf8d88e061d1b0f3db7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0155_000.markers.yaml, hash: 'sha256:4678c689faf1072f1ed0c3ff2d100b50f6650b1e4622649b300a7b036fd0c6cd'}
+  - {seq: 2, role: markers, filename: assets/KR6d0155_002.markers.yaml, hash: 'sha256:1958a0404a5da28225570c00ea37eae897562183ad8889efc700e1fd12459845'}
+  - {seq: 3, role: markers, filename: assets/KR6d0155_003.markers.yaml, hash: 'sha256:b5c58917f2723973cdcd153c78321059d78c48e55b790a3bc1bce4796ad8e5ea'}
+  - {seq: 4, role: markers, filename: assets/KR6d0155_004.markers.yaml, hash: 'sha256:39c3b6f1b97bb8886f6835eb012f4deeeb04bf4052098e413836a4371c1d7c30'}
+  - {seq: 5, role: markers, filename: assets/KR6d0155_005.markers.yaml, hash: 'sha256:3937ba14223a18a9fce63adfd7a6d691dd186a060bbbad357873090305899e76'}
+  - {seq: 6, role: markers, filename: assets/KR6d0155_006.markers.yaml, hash: 'sha256:63644c9d6986f5195323df6c3c96720ee6f977f5873ca22e5a7e55e7d4fe3fad'}
+  - {seq: 7, role: markers, filename: assets/KR6d0155_007.markers.yaml, hash: 'sha256:077c5328071e977ed3a1e5d969c77d7e58cbb083c7e8f0b68684946c5e1e1e19'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0155_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 法界次第初門總序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 5911
+  label: 法界次第初門卷上之上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 名色初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-2
+    span:
+    - body
+    - 281
+    - 281
+  label: 2 五陰初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-3
+    span:
+    - body
+    - 584
+    - 584
+  label: 3 十二入初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-4
+    span:
+    - body
+    - 1364
+    - 1364
+  label: 4 十八界初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-5
+    span:
+    - body
+    - 1869
+    - 1869
+  label: 5 十六知見初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-6
+    span:
+    - body
+    - 2554
+    - 2554
+  label: 6 見愛二煩惱初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-7
+    span:
+    - body
+    - 2878
+    - 2878
+  label: 7 三毒初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-8
+    span:
+    - body
+    - 3189
+    - 3189
+  label: 8 五蓋初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-9
+    span:
+    - body
+    - 3604
+    - 3604
+  label: 9 十使初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-10
+    span:
+    - body
+    - 4428
+    - 4428
+  label: 10 九十八使初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-11
+    span:
+    - body
+    - 5066
+    - 5066
+  label: 11 十惡初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0155_T_001a-mulu-12
+    span:
+    - body
+    - 5432
+    - 5432
+  label: 12 十善初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 6721
+  label: 法界次第初門卷上之下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 13 三歸戒初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-2
+    span:
+    - body
+    - 448
+    - 448
+  label: 14 五戒初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-3
+    span:
+    - body
+    - 1178
+    - 1178
+  label: 15 四禪初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-4
+    span:
+    - body
+    - 2584
+    - 2584
+  label: 16 四無量心初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-5
+    span:
+    - body
+    - 3007
+    - 3007
+  label: 17 四空定初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-6
+    span:
+    - body
+    - 3511
+    - 3511
+  label: 18 六妙門初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-7
+    span:
+    - body
+    - 4266
+    - 4266
+  label: 19 十六特勝初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0155_T_001b-mulu-8
+    span:
+    - body
+    - 5648
+    - 5648
+  label: 20 通明禪初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 5652
+  label: 法界次第初門卷中之上
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 21 九想初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-2
+    span:
+    - body
+    - 405
+    - 405
+  label: 22 八念初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-3
+    span:
+    - body
+    - 918
+    - 918
+  label: 23 十想初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-4
+    span:
+    - body
+    - 1563
+    - 1563
+  label: 24 八背捨初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-5
+    span:
+    - body
+    - 2356
+    - 2356
+  label: 25 八勝處初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-6
+    span:
+    - body
+    - 2902
+    - 2902
+  label: 26 十一切處初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-7
+    span:
+    - body
+    - 3288
+    - 3288
+  label: 27 十四變化初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-8
+    span:
+    - body
+    - 3594
+    - 3594
+  label: 28 六神通初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-9
+    span:
+    - body
+    - 4018
+    - 4018
+  label: 29 九次第定初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-10
+    span:
+    - body
+    - 4431
+    - 4431
+  label: 30 三三昧初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-11
+    span:
+    - body
+    - 4773
+    - 4773
+  label: 31 師子奮迅三昧初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0155_T_002a-mulu-12
+    span:
+    - body
+    - 5064
+    - 5064
+  label: 32 超越三昧初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 6350
+  label: 法界次第初門卷中之下
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 33 四諦初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-2
+    span:
+    - body
+    - 797
+    - 797
+  label: 34 十六行初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-3
+    span:
+    - body
+    - 1289
+    - 1289
+  label: 35 生法二空初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-4
+    span:
+    - body
+    - 1590
+    - 1590
+  label: 36 三十七品初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-5
+    span:
+    - body
+    - 3589
+    - 3589
+  label: 37 三解脫初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-6
+    span:
+    - body
+    - 4053
+    - 4053
+  label: 38 三無漏根初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-7
+    span:
+    - body
+    - 4290
+    - 4290
+  label: 39 十一智初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0155_T_002b-mulu-8
+    span:
+    - body
+    - 4765
+    - 4765
+  label: 40 十二因緣初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 8411
+  label: 法界次第初門卷下之上
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 41 四弘誓願初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-mulu-2
+    span:
+    - body
+    - 1083
+    - 1083
+  label: 42 六波羅蜜初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-mulu-3
+    span:
+    - body
+    - 3528
+    - 3528
+  label: 43 四依初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-mulu-4
+    span:
+    - body
+    - 4247
+    - 4247
+  label: 44 九種大禪初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-mulu-5
+    span:
+    - body
+    - 5621
+    - 5621
+  label: 45 十八空初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0155_T_003a-mulu-6
+    span:
+    - body
+    - 7116
+    - 7116
+  label: 46 十喻初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 7832
+  label: 法界次第初門卷下之下
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 47 百八三昧初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-2
+    span:
+    - body
+    - 677
+    - 677
+  label: 48 五百陀羅尼初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-3
+    span:
+    - body
+    - 1205
+    - 1205
+  label: 49 四攝初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-4
+    span:
+    - body
+    - 1651
+    - 1651
+  label: 50 六和敬初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-5
+    span:
+    - body
+    - 2274
+    - 2274
+  label: 51 八種變化初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-6
+    span:
+    - body
+    - 2822
+    - 2822
+  label: 52 四無礙辯初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-7
+    span:
+    - body
+    - 3279
+    - 3279
+  label: 53 十力初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-8
+    span:
+    - body
+    - 4017
+    - 4017
+  label: 54 四無所畏初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-9
+    span:
+    - body
+    - 4563
+    - 4563
+  label: 55 十八不共法初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-10
+    span:
+    - body
+    - 5490
+    - 5490
+  label: 56 大慈大悲初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-11
+    span:
+    - body
+    - 5810
+    - 5810
+  label: 57 三十二相初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-12
+    span:
+    - body
+    - 6286
+    - 6286
+  label: 58 八十種好初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-13
+    span:
+    - body
+    - 7019
+    - 7019
+  label: 59 八音初門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0155_T_003b-mulu-14
+    span:
+    - body
+    - 7530
+    - 7530
+  label: 60 三念處初門
+  type: mulu
+  level: 1
+hash: sha256:5c862137ae3dd884bedc8bc8dc1d3ec24dcabaa153d1df6a0fd715cce5ee349d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
