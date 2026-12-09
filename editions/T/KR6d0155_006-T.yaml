@@ -8,12 +8,12 @@ body:
   hash: sha256:3d051494ec000e3f7bc4c933bb3f475f09511b3912549540248c16a3c7721781
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界次第初門卷下之上, id: KR6d0155_T_003a-juan-start, juan_n: 003a, jhead: 法界次第初門卷下之上}
-  - {type: 其他, offset: 9, content: 41 四弘誓願初門, id: KR6d0155_T_003a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1083, content: 42 六波羅蜜初門, id: KR6d0155_T_003a-mulu-2, level: '1'}
-  - {type: 其他, offset: 3528, content: 43 四依初門, id: KR6d0155_T_003a-mulu-3, level: '1'}
-  - {type: 其他, offset: 4247, content: 44 九種大禪初門, id: KR6d0155_T_003a-mulu-4, level: '1'}
-  - {type: 其他, offset: 5621, content: 45 十八空初門, id: KR6d0155_T_003a-mulu-5, level: '1'}
-  - {type: 其他, offset: 7116, content: 46 十喻初門, id: KR6d0155_T_003a-mulu-6, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 41 四弘誓願初門, id: KR6d0155_T_003a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1083, content: 42 六波羅蜜初門, id: KR6d0155_T_003a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3528, content: 43 四依初門, id: KR6d0155_T_003a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4247, content: 44 九種大禪初門, id: KR6d0155_T_003a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5621, content: 45 十八空初門, id: KR6d0155_T_003a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7116, content: 46 十喻初門, id: KR6d0155_T_003a-mulu-6, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8411, content: 法界次第初門卷下之上, id: KR6d0155_T_003a-juan-end, juan_n: 003a, jhead: 法界次第初門卷下之上}
 metadata:
   title: 法界次第初門
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1925.xml
     old_id: T46n1925
-hash: sha256:91c8f40c21f62b3925f45081f1ac44eb78499ff0fe12c8fc7794006bf6b5aaf4
+hash: sha256:694121693d8c753578e6466c0703a90b381e374aba567ddc2e9fd77fc1e082ae

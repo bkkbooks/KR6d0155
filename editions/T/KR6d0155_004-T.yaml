@@ -8,18 +8,18 @@ body:
   hash: sha256:7e0e62126f664120aa89d49401e96274eaee8f7c8f037d72302acc5f9df1b05f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界次第初門卷中之上, id: KR6d0155_T_002a-juan-start, juan_n: 002a, jhead: 法界次第初門卷中之上}
-  - {type: 其他, offset: 9, content: 21 九想初門, id: KR6d0155_T_002a-mulu-1, level: '1'}
-  - {type: 其他, offset: 405, content: 22 八念初門, id: KR6d0155_T_002a-mulu-2, level: '1'}
-  - {type: 其他, offset: 918, content: 23 十想初門, id: KR6d0155_T_002a-mulu-3, level: '1'}
-  - {type: 其他, offset: 1563, content: 24 八背捨初門, id: KR6d0155_T_002a-mulu-4, level: '1'}
-  - {type: 其他, offset: 2356, content: 25 八勝處初門, id: KR6d0155_T_002a-mulu-5, level: '1'}
-  - {type: 其他, offset: 2902, content: 26 十一切處初門, id: KR6d0155_T_002a-mulu-6, level: '1'}
-  - {type: 其他, offset: 3288, content: 27 十四變化初門, id: KR6d0155_T_002a-mulu-7, level: '1'}
-  - {type: 其他, offset: 3594, content: 28 六神通初門, id: KR6d0155_T_002a-mulu-8, level: '1'}
-  - {type: 其他, offset: 4018, content: 29 九次第定初門, id: KR6d0155_T_002a-mulu-9, level: '1'}
-  - {type: 其他, offset: 4431, content: 30 三三昧初門, id: KR6d0155_T_002a-mulu-10, level: '1'}
-  - {type: 其他, offset: 4773, content: 31 師子奮迅三昧初門, id: KR6d0155_T_002a-mulu-11, level: '1'}
-  - {type: 其他, offset: 5064, content: 32 超越三昧初門, id: KR6d0155_T_002a-mulu-12, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 21 九想初門, id: KR6d0155_T_002a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 405, content: 22 八念初門, id: KR6d0155_T_002a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 918, content: 23 十想初門, id: KR6d0155_T_002a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1563, content: 24 八背捨初門, id: KR6d0155_T_002a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2356, content: 25 八勝處初門, id: KR6d0155_T_002a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2902, content: 26 十一切處初門, id: KR6d0155_T_002a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3288, content: 27 十四變化初門, id: KR6d0155_T_002a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3594, content: 28 六神通初門, id: KR6d0155_T_002a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4018, content: 29 九次第定初門, id: KR6d0155_T_002a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4431, content: 30 三三昧初門, id: KR6d0155_T_002a-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4773, content: 31 師子奮迅三昧初門, id: KR6d0155_T_002a-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5064, content: 32 超越三昧初門, id: KR6d0155_T_002a-mulu-12, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5652, content: 法界次第初門卷中之上, id: KR6d0155_T_002a-juan-end, juan_n: 002a, jhead: 法界次第初門卷中之上}
 metadata:
   title: 法界次第初門
@@ -29,4 +29,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1925.xml
     old_id: T46n1925
-hash: sha256:f3073d96bac3f86ad31db42565b5878c16ba2903a5f4690e41d1044d828243f0
+hash: sha256:559e23f69f85eafa3cb3cd84c4446fbe1e8b3d5c02a915f1459a51ede37992cc

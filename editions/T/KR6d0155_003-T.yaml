@@ -8,14 +8,14 @@ body:
   hash: sha256:35f7a381858ad50459668b8665bd18569b3c3d26bdde7459767bed561cbc478e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界次第初門卷上之下, id: KR6d0155_T_001b-juan-start, juan_n: 001b, jhead: 法界次第初門卷上之下}
-  - {type: 其他, offset: 9, content: 13 三歸戒初門, id: KR6d0155_T_001b-mulu-1, level: '1'}
-  - {type: 其他, offset: 448, content: 14 五戒初門, id: KR6d0155_T_001b-mulu-2, level: '1'}
-  - {type: 其他, offset: 1178, content: 15 四禪初門, id: KR6d0155_T_001b-mulu-3, level: '1'}
-  - {type: 其他, offset: 2584, content: 16 四無量心初門, id: KR6d0155_T_001b-mulu-4, level: '1'}
-  - {type: 其他, offset: 3007, content: 17 四空定初門, id: KR6d0155_T_001b-mulu-5, level: '1'}
-  - {type: 其他, offset: 3511, content: 18 六妙門初門, id: KR6d0155_T_001b-mulu-6, level: '1'}
-  - {type: 其他, offset: 4266, content: 19 十六特勝初門, id: KR6d0155_T_001b-mulu-7, level: '1'}
-  - {type: 其他, offset: 5648, content: 20 通明禪初門, id: KR6d0155_T_001b-mulu-8, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 13 三歸戒初門, id: KR6d0155_T_001b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 448, content: 14 五戒初門, id: KR6d0155_T_001b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1178, content: 15 四禪初門, id: KR6d0155_T_001b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2584, content: 16 四無量心初門, id: KR6d0155_T_001b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3007, content: 17 四空定初門, id: KR6d0155_T_001b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3511, content: 18 六妙門初門, id: KR6d0155_T_001b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4266, content: 19 十六特勝初門, id: KR6d0155_T_001b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5648, content: 20 通明禪初門, id: KR6d0155_T_001b-mulu-8, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6721, content: 法界次第初門卷上之下, id: KR6d0155_T_001b-juan-end, juan_n: 001b, jhead: 法界次第初門卷上之下}
 metadata:
   title: 法界次第初門
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1925.xml
     old_id: T46n1925
-hash: sha256:36b37249df251e3bf589585c31543b30a438f1fbaf46b148626ef410a96b33f8
+hash: sha256:91c215e69300bf93d7fafa99a8aacef24e8e7452505e00ec7628553b0236e222

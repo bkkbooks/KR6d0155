@@ -8,18 +8,18 @@ body:
   hash: sha256:a967dbabc500ac83010cd85a18ea1e0fe4a985db6e36266d32756cc541121d88
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界次第初門卷上之上, id: KR6d0155_T_001a-juan-start, juan_n: 001a, jhead: 法界次第初門卷上之上}
-  - {type: 其他, offset: 9, content: 1 名色初門, id: KR6d0155_T_001a-mulu-1, level: '1'}
-  - {type: 其他, offset: 281, content: 2 五陰初門, id: KR6d0155_T_001a-mulu-2, level: '1'}
-  - {type: 其他, offset: 584, content: 3 十二入初門, id: KR6d0155_T_001a-mulu-3, level: '1'}
-  - {type: 其他, offset: 1364, content: 4 十八界初門, id: KR6d0155_T_001a-mulu-4, level: '1'}
-  - {type: 其他, offset: 1869, content: 5 十六知見初門, id: KR6d0155_T_001a-mulu-5, level: '1'}
-  - {type: 其他, offset: 2554, content: 6 見愛二煩惱初門, id: KR6d0155_T_001a-mulu-6, level: '1'}
-  - {type: 其他, offset: 2878, content: 7 三毒初門, id: KR6d0155_T_001a-mulu-7, level: '1'}
-  - {type: 其他, offset: 3189, content: 8 五蓋初門, id: KR6d0155_T_001a-mulu-8, level: '1'}
-  - {type: 其他, offset: 3604, content: 9 十使初門, id: KR6d0155_T_001a-mulu-9, level: '1'}
-  - {type: 其他, offset: 4428, content: 10 九十八使初門, id: KR6d0155_T_001a-mulu-10, level: '1'}
-  - {type: 其他, offset: 5066, content: 11 十惡初門, id: KR6d0155_T_001a-mulu-11, level: '1'}
-  - {type: 其他, offset: 5432, content: 12 十善初門, id: KR6d0155_T_001a-mulu-12, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 1 名色初門, id: KR6d0155_T_001a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 281, content: 2 五陰初門, id: KR6d0155_T_001a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 584, content: 3 十二入初門, id: KR6d0155_T_001a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1364, content: 4 十八界初門, id: KR6d0155_T_001a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1869, content: 5 十六知見初門, id: KR6d0155_T_001a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2554, content: 6 見愛二煩惱初門, id: KR6d0155_T_001a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2878, content: 7 三毒初門, id: KR6d0155_T_001a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3189, content: 8 五蓋初門, id: KR6d0155_T_001a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3604, content: 9 十使初門, id: KR6d0155_T_001a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4428, content: 10 九十八使初門, id: KR6d0155_T_001a-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5066, content: 11 十惡初門, id: KR6d0155_T_001a-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5432, content: 12 十善初門, id: KR6d0155_T_001a-mulu-12, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5911, content: 法界次第初門卷上之上, id: KR6d0155_T_001a-juan-end, juan_n: 001a, jhead: 法界次第初門卷上之上}
 metadata:
   title: 法界次第初門
@@ -29,4 +29,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1925.xml
     old_id: T46n1925
-hash: sha256:255e0fd7e45156fb5cb511652b5e4b83eca032337734de9d003e54c69976f1c0
+hash: sha256:ac97c4df4b2aa5418487faee0e8b8473cc581092ad61712cc793c6dc072ffbc2
